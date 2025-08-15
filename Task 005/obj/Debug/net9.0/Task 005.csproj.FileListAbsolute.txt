@@ -1,0 +1,14 @@
+D:\Programming\Dot Net\C #\Lec 005\Task 005\bin\Debug\net9.0\Task 005.exe
+D:\Programming\Dot Net\C #\Lec 005\Task 005\bin\Debug\net9.0\Task 005.deps.json
+D:\Programming\Dot Net\C #\Lec 005\Task 005\bin\Debug\net9.0\Task 005.runtimeconfig.json
+D:\Programming\Dot Net\C #\Lec 005\Task 005\bin\Debug\net9.0\Task 005.dll
+D:\Programming\Dot Net\C #\Lec 005\Task 005\bin\Debug\net9.0\Task 005.pdb
+D:\Programming\Dot Net\C #\Lec 005\Task 005\obj\Debug\net9.0\Task 005.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\Dot Net\C #\Lec 005\Task 005\obj\Debug\net9.0\Task 005.AssemblyInfoInputs.cache
+D:\Programming\Dot Net\C #\Lec 005\Task 005\obj\Debug\net9.0\Task 005.AssemblyInfo.cs
+D:\Programming\Dot Net\C #\Lec 005\Task 005\obj\Debug\net9.0\Task 005.csproj.CoreCompileInputs.cache
+D:\Programming\Dot Net\C #\Lec 005\Task 005\obj\Debug\net9.0\Task 005.dll
+D:\Programming\Dot Net\C #\Lec 005\Task 005\obj\Debug\net9.0\refint\Task 005.dll
+D:\Programming\Dot Net\C #\Lec 005\Task 005\obj\Debug\net9.0\Task 005.pdb
+D:\Programming\Dot Net\C #\Lec 005\Task 005\obj\Debug\net9.0\Task 005.genruntimeconfig.cache
+D:\Programming\Dot Net\C #\Lec 005\Task 005\obj\Debug\net9.0\ref\Task 005.dll
